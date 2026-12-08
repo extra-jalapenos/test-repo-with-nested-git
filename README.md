@@ -16,3 +16,6 @@ I'll now do the following:
 `git commit test.txt`
 
 ... and then seeing if this goes up to the og remote.
+
+Result: failed as expected.
+![terminal](image.png)
