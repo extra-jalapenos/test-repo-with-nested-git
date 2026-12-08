@@ -8,7 +8,7 @@ I'll now do the following:
 
 ## Creating an untracked folder
 
-```
+```bash
 mkdir nested_repo
 cd nested_repo
 git init
