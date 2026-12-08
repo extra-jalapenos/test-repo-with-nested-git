@@ -8,12 +8,14 @@ I'll now do the following:
 
 ## Creating an untracked folder
 
-`mkdir nested_repo`
-`cd nested_repo`
-`git init`
-`touch test.txt`
-`git add test.txt`
-`git commit test.txt`
+```
+mkdir nested_repo
+cd nested_repo
+git init
+touch test.txt
+git add test.txt
+git commit -m "add test.txt in nested_repo"
+```
 
 ... and then seeing if this goes up to the og remote.
 
